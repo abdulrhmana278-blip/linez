@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linez"
+version = "0.1.0"
+description = "Fast line counter for code, comments and blanks, broken down by language, folder or file."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Abdulrhman Amr", email = "abdulrhmana278@gmail.com" }]
+keywords = [
+    "loc",
+    "lines-of-code",
+    "cloc",
+    "code-statistics",
+    "cli",
+    "termux",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+linez = "linez:cli"
+
+[project.urls]
+Homepage = "https://github.com/abdulrhmana278-blip"
+Source = "https://github.com/abdulrhmana278-blip"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["linez"]
